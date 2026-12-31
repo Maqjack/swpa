@@ -1,0 +1,11 @@
+Copyright (c) 2026 Maciej Jackowicz (Maqjack), SimpleCraftStudio.
+All rights reserved.
+
+The text and images in this repository describe the SWPA Kit, a commercial
+product. No open source licence is granted. You may view this repository and
+fork it on GitHub as GitHub's Terms of Service allow, and link to it. Any other
+copying, modification, redistribution or commercial use needs the author's
+written permission, except where the law allows it.
+
+The SWPA Kit itself is not included here. It is provided separately, under its
+own licence.
